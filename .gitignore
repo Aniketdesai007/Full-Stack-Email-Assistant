@@ -1,0 +1,15 @@
+# --- FRONTEND ---
+Frontend/node_modules/
+Frontend/build/
+Frontend/.env
+
+# --- BACKEND (Spring Boot) ---
+Backend/target/
+Backend/.env
+Backend/.idea/
+Backend/*.iml
+
+# --- General ---
+*.log
+.DS_Store
+Thumbs.db
